@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "947107799304",
+    "project_id": "beauty-app-464012",
+    "storage_bucket": "beauty-app-464012.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947107799304:android:1dd0356e091440d6b50cbd",
+        "android_client_info": {
+          "package_name": "com.example.composelearning"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "947107799304-h6vhfon5002mgjvff8ok18mh72sk73b2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.composelearning",
+            "certificate_hash": "dac89ec80ee1f30be0a060c21e7aea0a4ae95ed9"
+          }
+        },
+        {
+          "client_id": "947107799304-d0s746581nbpa2s1if8r74i7h476ff49.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7fQV3RwAKMGrCFLRvLrbdM9n7e-99jrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "947107799304-d0s746581nbpa2s1if8r74i7h476ff49.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
